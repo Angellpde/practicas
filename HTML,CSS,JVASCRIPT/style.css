@@ -1,0 +1,33 @@
+*{
+    margin: 6px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background-color: aqua;
+    padding: 10px 20px;
+    color: rgb(0, 0, 0);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: color 0.2s;
+
+}
+
+ul li a:hover {
+    color: rgb(255, 255, 255);
+}
